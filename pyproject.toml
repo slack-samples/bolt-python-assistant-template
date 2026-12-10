@@ -4,7 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.9"
 dependencies = [
     "slack-sdk==3.49.0",
-    "slack-bolt==1.31.0",
+    "slack-bolt==1.31.1",
     "slack-cli-hooks<1.0.0",
     # If you use a different LLM vendor, replace this dependency
     "openai==3.62.0",
